@@ -64,7 +64,11 @@ public final class WarmWelcomePlugin extends JavaPlugin implements Listener {
     }
 
     private Component format(String template, Player player) {
-        return miniMessage.deserialize(template, Placeholder.unparsed("player", player.getName()));
+        return miniMessage.deserialize(
+                template,
+                Placeholder.unparsed("player", player.getName()),
+                Placeholder.unparsed("online", String.valueOf(getServer().getOnlinePlayers().size()))
+        );
     }
 
     private Duration ticksToDuration(long ticks) {

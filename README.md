@@ -7,6 +7,7 @@ A small [Paper](https://papermc.io/) plugin that replaces the default join and q
 - Configurable **join**, **first-join** and **quit** messages
 - Uses [MiniMessage](https://docs.advntr.dev/minimessage/format.html) formatting (colors, bold, gradients and more)
 - `<player>` placeholder replaced with the player's name
+- `<online>` placeholder replaced with the number of online players
 - Optional welcome **title** and subtitle with configurable timings
 - `/warmwelcome reload` command to apply config changes without restarting
 - No dependencies beyond Paper
@@ -27,7 +28,7 @@ A small [Paper](https://papermc.io/) plugin that replaces the default join and q
 
 ```yaml
 messages:
-  join: "<green>+</green> <gray><player> joined the server.</gray>"
+  join: "<green>+</green> <gray><player> joined the server.</gray> <dark_gray>(<online> online)</dark_gray>"
   first-join: "<gold><bold>Welcome to the server, <player>!</bold></gold> <yellow>This is your first time here.</yellow>"
   quit: "<red>-</red> <gray><player> left the server.</gray>"
 

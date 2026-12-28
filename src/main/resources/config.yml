@@ -2,12 +2,14 @@
 #
 # Messages use MiniMessage formatting: https://docs.advntr.dev/minimessage/format.html
 # For example: <green>Hello</green>, <bold>text</bold>, <gold>text</gold>
-# The placeholder <player> is replaced with the player's name.
+# Placeholders:
+#   <player>  the player's name
+#   <online>  the number of players currently online
 # Set a message to "" to disable it.
 
 messages:
   # Shown when a player who has joined before comes back.
-  join: "<green>+</green> <gray><player> joined the server.</gray>"
+  join: "<green>+</green> <gray><player> joined the server.</gray> <dark_gray>(<online> online)</dark_gray>"
   # Shown the very first time a player joins.
   first-join: "<gold><bold>Welcome to the server, <player>!</bold></gold> <yellow>This is your first time here.</yellow>"
   # Shown when a player leaves.
