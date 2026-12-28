@@ -31,7 +31,6 @@ public final class WarmWelcomePlugin extends JavaPlugin implements Listener {
     public void onPlayerJoin(PlayerJoinEvent event) {
         Player player = event.getPlayer();
 
-        // Replace the vanilla messages so the ones from config.yml are used.
         event.joinMessage(null);
 
         boolean firstJoin = !player.hasPlayedBefore();
