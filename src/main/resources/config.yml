@@ -18,6 +18,8 @@ messages:
 # Optional title shown on the screen when a player joins.
 title:
   enabled: true
+  # When true, the title is only shown to players who are joining for the first time.
+  only-first-join: false
   title: "<gold>Welcome!</gold>"
   subtitle: "<gray>Have fun, <player>.</gray>"
   # Times are in ticks (20 ticks = 1 second).

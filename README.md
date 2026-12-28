@@ -9,6 +9,7 @@ A small [Paper](https://papermc.io/) plugin that replaces the default join and q
 - `<player>` placeholder replaced with the player's name
 - `<online>` placeholder replaced with the number of online players
 - Optional welcome **title** and subtitle with configurable timings
+- Option to show the title only to first-time players (`title.only-first-join`)
 - `/warmwelcome reload` command to apply config changes without restarting
 - No dependencies beyond Paper
 
@@ -34,6 +35,7 @@ messages:
 
 title:
   enabled: true
+  only-first-join: false
   title: "<gold>Welcome!</gold>"
   subtitle: "<gray>Have fun, <player>.</gray>"
   fade-in-ticks: 10

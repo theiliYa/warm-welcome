@@ -34,10 +34,12 @@ public final class WarmWelcomePlugin extends JavaPlugin implements Listener {
         // Replace the vanilla messages so the ones from config.yml are used.
         event.joinMessage(null);
 
-        String path = player.hasPlayedBefore() ? "messages.join" : "messages.first-join";
-        announce(path, player);
+        boolean firstJoin = !player.hasPlayedBefore();
+        announce(firstJoin ? "messages.first-join" : "messages.join", player);
 
-        if (getConfig().getBoolean("title.enabled", false)) {
+        boolean titleEnabled = getConfig().getBoolean("title.enabled", false);
+        boolean titleOnlyFirstJoin = getConfig().getBoolean("title.only-first-join", false);
+        if (titleEnabled && (!titleOnlyFirstJoin || firstJoin)) {
             Component title = format(getConfig().getString("title.title", ""), player);
             Component subtitle = format(getConfig().getString("title.subtitle", ""), player);
             Title.Times times = Title.Times.times(
