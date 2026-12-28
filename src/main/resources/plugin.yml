@@ -1,0 +1,15 @@
+name: WarmWelcome
+version: 1.0.0
+main: dev.iliya.warmwelcome.WarmWelcomePlugin
+api-version: '1.21'
+description: Welcomes players with configurable join, quit and first-join messages.
+author: iliYa
+commands:
+  warmwelcome:
+    description: Reload the WarmWelcome configuration.
+    usage: /warmwelcome reload
+    permission: warmwelcome.admin
+permissions:
+  warmwelcome.admin:
+    description: Allows reloading the WarmWelcome configuration.
+    default: op
